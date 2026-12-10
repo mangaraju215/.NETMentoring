@@ -1,0 +1,26 @@
+# Build outputs (created again when the solution is built)
+**/bin/
+**/obj/
+artifacts/
+
+# Visual Studio and editor settings specific to one machine
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Test results and code coverage
+TestResults/
+**/TestResults/
+coverage/
+*.coverage
+*.coveragexml
+
+# Temporary and operating-system files
+*.tmp
+*.bak
+Thumbs.db
+.DS_Store
