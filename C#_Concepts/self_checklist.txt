@@ -1,0 +1,31 @@
+
+What is the difference between reference and value types? 
+We have separate list of reference(int, struct, double etc) and value types (object, string etc.) -- For value types change in the value in the variable will be limited to local scope. But in reference type .. it will reflect in reference, when we assign to something else .. changed value will reflect.
+
+What is boxing and unboxing? 
+Boxing wraps a value-type value in an object, copying the value into that object.Unboxing extracts the value using an explicit cast.The unboxing type must match the boxed value type.
+e.g int value boxed into object type variable, the same value can be extracted using the int(objVar) to int variable.Multipl
+
+What is a class? What is an interface? 
+Class is template of variables and methods.. which can be instantiated. Interfaces are contract agreement.. shall be implemented by inherited class. 
+Mulitiple classes cannot be inherited, but multiple interfaces can be inherited. 
+
+What is the difference between class and structure? 
+Class is reference type and and structure is Value type. We can do inheritance with Classes .. with structures we cannot. structures will be used for small data and classes will be used for bigger usage.
+
+What is a generic type? What is Covariance and Contravariance? 
+A generic type uses type parameters so the same definition can work with different types while preserving type checking.List<T> and Dictionary<TKey, TValue> are common generic types.Covariance allows a more specific type to be used through a more general type. Generic interfaces and delegates declare it using out.Contravariance allows something that accepts a general type to be used where something accepting a more specific type is required. It uses in.These variance conversions apply to reference-type arguments of supported generic interfaces and delegates.
+
+What is delegate? 
+A delegate is a type-safe reference to a method or methods with a compatible signature. It is similar to FUnction pointer in Delphi.
+
+
+What is event? 
+An event lets an object notify subscribers when something happens. It uses a delegate type to define the notification’s signature. we can use these events internally within an application or outside of any application to listen.
+
+What is the difference between delegate and event?
+A delegate represents callable methods. An event provides controlled subscription to notifications using a delegate. Attaching e.g for my understanding.
+public Action Callback;
+public event Action Completed;
+worker.Callback?.Invoke();  // Allowed
+worker.Completed?.Invoke(); // Compilation error outside its declaring type
